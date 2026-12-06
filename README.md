@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1833-maximum-ice-cream-bars](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0130-surrounded-regions) |
 | [0513-find-bottom-left-tree-value](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [1202-smallest-string-with-swaps](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -166,4 +168,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
