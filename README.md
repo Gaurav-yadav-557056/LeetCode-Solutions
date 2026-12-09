@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0748-shortest-completing-word](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0748-shortest-completing-word) |
 | [0929-unique-email-addresses](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [1202-smallest-string-with-swaps](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1624-largest-substring-between-two-equal-characters](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2206-divide-array-into-equal-pairs) |
 ## Union-Find
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1544-make-the-string-great](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
+| [1624-largest-substring-between-two-equal-characters](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
