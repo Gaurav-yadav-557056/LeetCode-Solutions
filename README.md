@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1528-shuffle-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1528-shuffle-string) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1833-maximum-ice-cream-bars](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1360-number-of-days-between-two-dates](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1360-number-of-days-between-two-dates) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
+| [1528-shuffle-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1528-shuffle-string) |
 | [1544-make-the-string-great](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
