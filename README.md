@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1154-day-of-the-year](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1154-day-of-the-year) |
 | [1202-smallest-string-with-swaps](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
+| [1544-make-the-string-great](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -199,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Stack
+|  |
+| ------- |
+| [1544-make-the-string-great](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 <!---LeetCode Topics End-->
