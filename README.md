@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [1154-day-of-the-year](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1154-day-of-the-year) |
 | [1202-smallest-string-with-swaps](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1544-make-the-string-great](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1624-largest-substring-between-two-equal-characters) |
