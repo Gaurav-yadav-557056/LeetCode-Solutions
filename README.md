@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0130-surrounded-regions) |
 | [0748-shortest-completing-word](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0748-shortest-completing-word) |
+| [0806-number-of-lines-to-write-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0806-number-of-lines-to-write-string) |
 | [0929-unique-email-addresses](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [0994-rotting-oranges](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0657-robot-return-to-origin) |
 | [0680-valid-palindrome-ii](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0748-shortest-completing-word](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0748-shortest-completing-word) |
+| [0806-number-of-lines-to-write-string](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0806-number-of-lines-to-write-string) |
 | [0929-unique-email-addresses](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [1154-day-of-the-year](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1154-day-of-the-year) |
 | [1202-smallest-string-with-swaps](https://github.com/Gaurav-yadav-557056/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
